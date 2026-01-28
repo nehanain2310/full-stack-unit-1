@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Admin Dashboard</title>
+        <link rel="stylesheet" href="Exp_1.2.css">
+    </head>
+    <body>
+        <div>
+            <button id="b1" onclick="LightMode()">Light Mode</button> <br><br>
+            <h2>Admin Dashboard <span id="Admin dashboard"></span></h2> <br><br>
+            <form action="#" style="background-color: rgb(166, 162, 162); border: 3px solid  rgb(166, 162, 162); border-radius: 15px;padding: 100px; width: 10px; gap: 10px; height: 300px;"><b>Navigation</b></form> &nbsp;&nbsp; &nbsp;  
+            <form action="#" style="background-color: rgb(166, 162, 162); border: 3px solid  rgb(166, 162, 162); border-radius: 15px;padding: 50px; width :30px; gap: 10px; height : 100px;"><b>Analytics</b></form>&nbsp;&nbsp; &nbsp; 
+            <form action="#" style="background-color: rgb(166, 162, 162); border: 3px solid  rgb(166, 162, 162); border-radius: 15px;padding: 50px; width: 30px; gap: 10px;height: 100px;"><b>Users</b></form>&nbsp;&nbsp; &nbsp; &nbsp;
+            <form action="#" style="background-color: rgb(166, 162, 162); border: 3px solid  rgb(166, 162, 162); border-radius: 15px;padding: 50px; width: 30px; gap: 10px; height: 100px"><b>Settings</b></form>&nbsp;&nbsp; &nbsp;
+        </div>
+    </body>
+    <style>
+        #b1{
+            background-color: pink;
+        }
+        form {
+            display: inline-block;
+            vertical-align: top;
+        }
+    </style>
+    <script>
+        let isLight= true;
+        function LightMode() {
+            if(isLight){
+                document.body.style.backgroundColor = "pink";
+                document.body.style.color ="black";
+            }
+            else {
+                document.body.style.backgroundColor= "purple";
+                document.body.style.color= "white";
+            }
+            isLight= !isLight;
+        }
+        </script>
+    </script>
+</html>
